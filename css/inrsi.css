@@ -260,7 +260,8 @@ a.cta-link:hover {
 
 /* Match the existing landscape cards while retaining the full image in the dialog. */
 #PortfolioDiner .portfolio-link img,
-#PortfolioParcoursDoues .portfolio-link img {
+#PortfolioParcoursDoues .portfolio-link img,
+#PortfolioRelache .portfolio-link img {
   width: 100%;
   aspect-ratio: 400 / 267;
   object-fit: cover;
